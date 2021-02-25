@@ -29,3 +29,10 @@ Challenging answers: While answers are being read, other players may challenge t
 After all rounds have been played, all players total the scores from each round on their answer sheets. The player with the highest score is the winner.
 
 In case of a tie: The players who tie play one more round with a new letter. The player who has the highest score in that round is the winner.
+
+
+## Game variations
+Extra points: When answering with proper names or titles, score an extra point for using the key letter more than once as a first letter in your answer. For example: Ronald Reagan, Carson City, Simon and Schuster, and The Brady Bunch for 2 points; Hubert Horatio Humphrey for 3 points.
+
+Time Challenge: There are 3 yellow marks on the timer. For a more challenging game with less time, set the timer at any one of these marks.
+
