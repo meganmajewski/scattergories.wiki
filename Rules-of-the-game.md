@@ -1,18 +1,22 @@
-For 2-6 players
+For as many players as you want! But recommend 2-6 to keep rounds shorter. We also recommend having group audio chat available, whether it's via phone, Discord, Zoom, or in person!
 
 ## Object
 Quickly fill out a category list with answers that begin with the same letter. Score points if no other player matches your answers. Score the most points to win the game.
 
 ## Game play
-The game is played in 3 rounds. In each round, the die will roll and select a letter of the alphabet -- this is the "key letter", the letter that all your answers in this round must start with.
+The game is played in rounds. In each round, the die will roll and select a letter of the alphabet -- this is the "key letter", the letter that all your answers in this round must start with.
 
-To start a round, start the timer; you get 3:30 minutes per round. Each player now fills in their answer to each category. Answers must fit the category (see "Acceptable Answers" below) and must begin with the key letter that was rolled.
+To start a round, click the "Start" button; you get 3:30 minutes per round. Each player now fills in their answer to each category. Answers must fit the category (see "Acceptable Answers" below) and must begin with the key letter that was rolled.
 
-When the time is up, players must immediately stop writing.
+When the time is up, the answers will automatically be submitted and you'll be returned to the starting page!
 
-Scoring a round: Players read their answers aloud for the first category. Players correct their own answer sheets by circling an acceptable answer that DOES NOT match any other player's answer. Continue reading answers until all categories from this round have been scored. Score 1 point for each of your circled answers. Record your score at the top of the column of your answer sheet.
+Scoring a round: Click "View Results" to see what you submitted. Players take turns reading their answers aloud for the first category. Keep track on paper of how many answers you submitted that:
+1. are considered "acceptable" according to description below, and
+2. DO NOT match any other player's answer
 
-Starting a new round: Set the timer again, roll a new letter and continue playing using the same category list as you did in the previous round. Fill in the next column with your new answers. NOTE: If the same letter is rolled twice in a game, reroll the die for a different letter.
+Continue reading aloud answers until all categories from this round have been scored. Score 1 point for each answer that meets. Record your total score for the round on your piece of paper :)
+
+Starting a new round: While on the "View Results" page, click the "Next Game" button. The timer will start again with a new key letter.
 
 
 ### Rules for acceptable answers
@@ -33,6 +37,3 @@ In case of a tie: The players who tie play one more round with a new letter. The
 
 ## Game variations
 Extra points: When answering with proper names or titles, score an extra point for using the key letter more than once as a first letter in your answer. For example: Ronald Reagan, Carson City, Simon and Schuster, and The Brady Bunch for 2 points; Hubert Horatio Humphrey for 3 points.
-
-Time Challenge: There are 3 yellow marks on the timer. For a more challenging game with less time, set the timer at any one of these marks.
-
